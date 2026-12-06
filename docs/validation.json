@@ -13,7 +13,7 @@
     "rollup_expected_values": "passed by scripts/validate.py",
     "pipeline_expected_values": "passed by scripts/validate.py",
     "actions_to_do_expected_values": "passed by scripts/validate.py",
-    "xlsx_archive_integrity": "passed by scripts/validate.py",
+    "xlsx_archive_integrity": "Classeur XLSX vérifié dans le kit complet local; non inclus dans le dépôt GitHub public.",
     "root_page_creation_consistent": true,
     "course_duration_matches_syllabus": true
   },

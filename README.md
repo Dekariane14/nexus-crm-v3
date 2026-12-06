@@ -20,7 +20,7 @@
 - **[Conducteur pédagogique 6 h](docs/plan-pedagogique-6h.md)** : déroulé et preuves d'apprentissage.
 - **[Export initial CSV](data/Export_initial_etudiant.csv)** : données d'analyse avant modélisation.
 - **[Dataset JSON](data/demo-dataset.json)** : données normalisées utilisées par le manifeste.
-- **[Télécharger le dépôt complet en ZIP](https://github.com/Dekariane14/nexus-crm-v3/archive/refs/heads/main.zip)** : tous les fichiers du projet, y compris le cahier des charges, le classeur Excel, le blueprint, les règles UX/UI, les prompts, les tests et le script de validation.
+- **[Télécharger le dépôt complet en ZIP](https://github.com/Dekariane14/nexus-crm-v3/archive/refs/heads/main.zip)** : les fichiers publiés du projet : spécifications, guides, prompts, jeux de données CSV/JSON, tests et script de validation. Le cahier des charges complet et le classeur Excel sont inclus dans le kit complet fourni séparément.
 
 ## Démarrage étudiant
 

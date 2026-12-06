@@ -114,7 +114,7 @@ Cette manipulation doit pouvoir être faite directement dans Notion, sans demand
 Le jeu de données est entièrement fictif : 4 entreprises, 6 contacts, 5 opportunités et 8 actions. Les noms, e-mails, sites et numéros sont des données de démonstration. Ne les remplace pas par des données réelles de clients ou de camarades.
 
 - [Export initial étudiant CSV](../data/Export_initial_etudiant.csv)
-- [Classeur de données étudiant](../data/NEXUS_CRM_V3_Jeu_de_donnees.xlsx)
+- Le classeur Excel facultatif est inclus dans le kit complet fourni séparément par l'enseignant. Le dépôt GitHub publie le CSV et le JSON.
 - [Dataset normalisé JSON](../data/demo-dataset.json)
 
 L'export initial est volontairement dénormalisé. Plusieurs lignes répètent les informations d'une même entreprise ou d'un même contact. Cette répétition sert à comprendre pourquoi un CRM doit séparer les objets puis les relier.

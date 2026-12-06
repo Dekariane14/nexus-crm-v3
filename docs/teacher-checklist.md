@@ -9,7 +9,7 @@ Le package de bibliothèque et ses données ont fait l'objet de contrôles struc
 - [ ] Dépôt GitHub public accessible en lecture sans connexion.
 - [ ] URL brute du manifeste accessible : `releases/v3/manifest.json`.
 - [ ] Manifeste téléchargeable si Claude ne peut pas le récupérer.
-- [ ] CSV et classeur étudiant téléchargeables.
+- [ ] CSV et dataset JSON téléchargeables depuis GitHub. Classeur XLSX disponible dans le kit complet remis par l'enseignant.
 - [ ] Workspace de test Notion vierge disponible.
 - [ ] Vérifier que les étudiants ne créent pas manuellement la page `NEXUS CRM` : le prompt la crée.
 - [ ] Compte Claude Free indépendant disponible.

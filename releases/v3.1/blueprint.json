@@ -1,10 +1,10 @@
 {
-  "release": "3.1.0-rc.2",
+  "release": "3.1.0-rc.3",
   "root": [
     "R",
     "NEXUS CRM",
     "🧭",
-    "**Sales Command Center**\nPilote tes relances et tes opportunités. Ouvre les espaces ci-dessous pour gérer tes comptes et ton calendrier."
+    "**Sales Command Center**\nPilote tes relances et tes opportunités. Ouvre les espaces ci-dessous pour gérer tes comptes et ton calendrier.\n**Première utilisation ?** Ouvre Guide express pour savoir où saisir chaque information."
   ],
   "pages": [
     [
@@ -23,7 +23,7 @@
       "G",
       "Guide express",
       "📘",
-      "## Saisir\n1. Crée l’entreprise, puis le contact.\n2. Crée l’opportunité liée et son action.\n3. Termine l’action : renseigne Date réalisée (date effective) et Statut = Terminée. Ne confonds pas Date (prévue) et Date réalisée.\n## Piloter\nDéplace une affaire dans le Kanban, adapte sa probabilité et son montant. Pour un compte, consulte ses contacts et son historique. Les valeurs cumulées incluent les affaires clôturées.\n## Qualité\nUne seule fiche par objet. Réf. démo est réservée au jeu fictif ; laisse-la vide pour tes nouvelles fiches. Ne saisis pas de vraies données dans ce laboratoire.\n## MCP\nDemande à Claude de lire les actions en retard et à venir sans modifier les données."
+      "**Nouveau prospect ? Suis ces étapes dans l'ordre.**\n## 1. Entreprise\n[Ouvrir Entreprises]({{URL_E}}) → cherche le compte avant de cliquer sur Nouveau. Renseigne Entreprise, Secteur, Site web (si connu), Statut du compte = Prospect. Ne recrée pas une entreprise existante.\n## 2. Contact\n[Ouvrir Contacts]({{URL_C}}) → Nouveau. Renseigne Nom complet, Fonction, E-mail et Téléphone si connus, Statut = À qualifier ou Actif. Dans Entreprise, sélectionne la fiche créée à l'étape 1.\n## 3. Opportunité\n[Ouvrir Opportunités]({{URL_O}}) → Nouveau seulement si une affaire est identifiée. Renseigne Opportunité, Entreprise, Contact principal, Montant estimé, Étape, Probabilité (%) de 0 à 100 et Date de clôture cible si connue. Si aucun besoin n'est encore identifié, passe directement à l'action.\n## 4. Action commerciale\n[Ouvrir Actions commerciales]({{URL_A}}) → Nouveau. Renseigne Action, Type, Date prévue (champ Date), Statut = À faire, Priorité, Entreprise, Contact et Opportunité si concernée. Écris l'objectif dans Prochaine étape. Laisse Date réalisée vide.\n## 5. Chaque jour\n[Retour au Command Center]({{URL_R}}) → ouvre une action à traiter, réalise-la puis renseigne Compte rendu, Date réalisée et Statut = Terminée. Crée une nouvelle action pour la prochaine relance plutôt que d'effacer l'historique. Déplace l'affaire dans le Kanban et actualise montant, probabilité et échéance si nécessaire.\n## Retrouver mes informations\n[Comptes & Contacts]({{URL_P}}) : ouvre une entreprise pour retrouver ses relations, ou cherche un contact. [Data Hub]({{URL_D}}) : quatre bases sources et calendrier.\n**À retenir :** une seule fiche par objet ; Réf. démo reste vide pour une nouvelle fiche ; les rollups se calculent automatiquement. Valeur cumulée inclut les affaires clôturées. Aucun contact réel dans cet exercice.\n**MCP :** demande à Claude de lire les actions en retard et à venir sans modifier les données."
     ]
   ],
   "schema": [

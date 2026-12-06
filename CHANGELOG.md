@@ -1,3 +1,8 @@
+# V3.1.0-rc.3 (2026-12-06)
+
+- Guide express opérationnel dans Notion : parcours de saisie, champs, liens directs et suivi quotidien. Création après les bases, un appel supplémentaire. Aucune modification du schéma, des données ou des vues.
+- Recette visuelle RC1 documentée.
+
 # V3.1.0-rc.2 (2026-12-06)
 
 - Correction du rollup Nombre de contacts : `count` au lieu de `count_all`, conformément au résultat du test RC1.

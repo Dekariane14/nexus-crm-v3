@@ -7,3 +7,5 @@ Le CRM s'ouvre directement sur Sales Command Center (racine NEXUS CRM). Trois pa
 Les séquences 6 h du conducteur V3 restent applicables : analyser l'export, modéliser les quatre objets, construire puis manipuler, reporting, MCP, restitution. Les références et les résultats attendus sont actualisés dans la recette V3.1. Le portail contient une capture réelle annotée du menu Plug-ins et de l'état connecté, recadrée sans identité. Les écrans d'ajout et d'autorisation restent à vérifier pendant la recette.
 
 RC2 : correction du rollup de comptage. Un premier test RC1 a produit le CRM complet selon le compte rendu de Claude ; les vérifications visuelles et métier restent nécessaires.
+
+RC3 : dans Notion, le Guide express devient le parcours de prise en main. Il contient l'ordre de saisie, les champs à renseigner, les liens vers les bases et le suivi quotidien. Le guide est créé après les bases pour résoudre les URL propres à chaque étudiant.

@@ -1,0 +1,38 @@
+{
+  "dataset_version": "1.0.0",
+  "release": "NEXUS-CRM-V3",
+  "fictional": true,
+  "notice": "Toutes les organisations, personnes, coordonnées, opportunités et interactions sont fictives. Les adresses example.com et les domaines .example sont réservés aux exemples.",
+  "counts": {"companies": 4, "contacts": 6, "opportunities": 5, "actions": 8},
+  "companies": [
+    {"id": "ENT-001", "name": "Althéa Industrie", "sector": "Industrie", "website": "https://althea-industrie.example", "account_status": "Prospect"},
+    {"id": "ENT-002", "name": "Medivance Santé", "sector": "Santé", "website": "https://medivance-sante.example", "account_status": "Prospect"},
+    {"id": "ENT-003", "name": "LogiNova Transport", "sector": "Transport & logistique", "website": "https://loginova-transport.example", "account_status": "Prospect"},
+    {"id": "ENT-004", "name": "Atelier 9 Architecture", "sector": "Architecture", "website": "https://atelier9-architecture.example", "account_status": "Client"}
+  ],
+  "contacts": [
+    {"id": "CON-001", "full_name": "Camille Bernard", "company_id": "ENT-001", "role": "Directrice des systèmes d'information", "email": "camille.bernard@example.com", "phone": "+33 6 00 00 00 01", "status": "Actif"},
+    {"id": "CON-002", "full_name": "Mehdi Laurent", "company_id": "ENT-001", "role": "Responsable achats", "email": "mehdi.laurent@example.com", "phone": "+33 6 00 00 00 02", "status": "Actif"},
+    {"id": "CON-003", "full_name": "Sarah Petit", "company_id": "ENT-002", "role": "Responsable informatique", "email": "sarah.petit@example.com", "phone": "+33 6 00 00 00 03", "status": "Actif"},
+    {"id": "CON-004", "full_name": "Thomas Nguyen", "company_id": "ENT-003", "role": "Directeur général", "email": "thomas.nguyen@example.com", "phone": "+33 6 00 00 00 04", "status": "Actif"},
+    {"id": "CON-005", "full_name": "Léa Martin", "company_id": "ENT-003", "role": "Responsable des opérations", "email": "lea.martin@example.com", "phone": "+33 6 00 00 00 05", "status": "À qualifier"},
+    {"id": "CON-006", "full_name": "Hugo Robert", "company_id": "ENT-004", "role": "Associé", "email": "hugo.robert@example.com", "phone": "+33 6 00 00 00 06", "status": "Actif"}
+  ],
+  "opportunities": [
+    {"id": "OPP-001", "name": "Modernisation de l'infrastructure", "company_id": "ENT-001", "primary_contact_id": "CON-001", "amount_eur": 42000, "stage": "À qualifier", "probability_pct": 20, "target_close_date": "2027-01-30"},
+    {"id": "OPP-002", "name": "Audit de cybersécurité", "company_id": "ENT-001", "primary_contact_id": "CON-002", "amount_eur": 18000, "stage": "Proposition", "probability_pct": 60, "target_close_date": "2027-01-15"},
+    {"id": "OPP-003", "name": "Migration vers le cloud", "company_id": "ENT-002", "primary_contact_id": "CON-003", "amount_eur": 65000, "stage": "Découverte", "probability_pct": 30, "target_close_date": "2027-02-28"},
+    {"id": "OPP-004", "name": "TMS et intégration SI", "company_id": "ENT-003", "primary_contact_id": "CON-004", "amount_eur": 52000, "stage": "Négociation", "probability_pct": 80, "target_close_date": "2026-12-22"},
+    {"id": "OPP-005", "name": "Refonte du réseau informatique", "company_id": "ENT-004", "primary_contact_id": "CON-006", "amount_eur": 12000, "stage": "Gagnée", "probability_pct": 100, "target_close_date": "2026-11-30"}
+  ],
+  "actions": [
+    {"id": "ACT-001", "title": "Appel de découverte", "date": "2026-12-01", "type": "Appel", "status": "Terminée", "priority": "Normale", "company_id": "ENT-001", "contact_id": "CON-001", "opportunity_id": "OPP-001", "summary": "Premier échange sur les limites de l'infrastructure actuelle et les besoins de modernisation.", "next_step": "Qualifier les contraintes techniques et le calendrier."},
+    {"id": "ACT-002", "title": "Envoi de la proposition", "date": "2026-12-04", "type": "E-mail", "status": "Terminée", "priority": "Normale", "company_id": "ENT-001", "contact_id": "CON-002", "opportunity_id": "OPP-002", "summary": "Proposition d'audit transmise au service achats après échange avec la DSI.", "next_step": "Obtenir un retour sur le périmètre et les conditions."},
+    {"id": "ACT-003", "title": "Relance après proposition", "date": "2026-12-08", "type": "Relance", "status": "À faire", "priority": "Haute", "company_id": "ENT-001", "contact_id": "CON-002", "opportunity_id": "OPP-002", "summary": "Aucune réponse reçue depuis l'envoi de la proposition.", "next_step": "Appeler le contact pour confirmer la bonne réception et identifier les objections."},
+    {"id": "ACT-004", "title": "Réunion de cadrage cloud", "date": "2026-12-09", "type": "Réunion", "status": "À faire", "priority": "Haute", "company_id": "ENT-002", "contact_id": "CON-003", "opportunity_id": "OPP-003", "summary": "Réunion à organiser autour des applications, de la sécurité et des contraintes de migration.", "next_step": "Préparer les questions de cadrage et les participants."},
+    {"id": "ACT-005", "title": "Démonstration de la solution TMS", "date": "2026-12-03", "type": "Démonstration", "status": "Terminée", "priority": "Normale", "company_id": "ENT-003", "contact_id": "CON-004", "opportunity_id": "OPP-004", "summary": "Démonstration réalisée. Le prospect souhaite approfondir les interfaces avec son SI.", "next_step": "Documenter les interfaces nécessaires et les dépendances."},
+    {"id": "ACT-006", "title": "Validation du planning pilote", "date": "2026-12-10", "type": "Réunion", "status": "À faire", "priority": "Haute", "company_id": "ENT-003", "contact_id": "CON-005", "opportunity_id": "OPP-004", "summary": "Point de validation opérationnelle à planifier avec la responsable des opérations.", "next_step": "Valider les disponibilités et les critères de réussite du pilote."},
+    {"id": "ACT-007", "title": "Réunion de clôture", "date": "2026-11-28", "type": "Réunion", "status": "Terminée", "priority": "Normale", "company_id": "ENT-004", "contact_id": "CON-006", "opportunity_id": "OPP-005", "summary": "Accord obtenu sur la refonte du réseau et le périmètre de déploiement.", "next_step": "Préparer le lancement du projet."},
+    {"id": "ACT-008", "title": "Bilan de déploiement", "date": "2026-12-02", "type": "Compte rendu", "status": "Terminée", "priority": "Basse", "company_id": "ENT-004", "contact_id": "CON-006", "opportunity_id": "OPP-005", "summary": "Bilan initial réalisé avec le client après la mise en service.", "next_step": "Planifier le point de suivi à 30 jours."}
+  ]
+}

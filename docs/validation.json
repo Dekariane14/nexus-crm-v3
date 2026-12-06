@@ -1,0 +1,40 @@
+{
+  "release": "3.0.0",
+  "status": "prototype_validation_required",
+  "validation_scope": "Static package and data integrity only; no live Notion or Claude account was modified.",
+  "checks": {
+    "manifest_json_parse": true,
+    "four_canonical_databases": true,
+    "six_reciprocal_relationship_pairs": true,
+    "three_core_rollups": 3,
+    "five_functional_views": true,
+    "view_dsl_present_and_property_labels_checked": true,
+    "dataset_foreign_keys_and_unique_ids": "passed by scripts/validate.py",
+    "rollup_expected_values": "passed by scripts/validate.py",
+    "pipeline_expected_values": "passed by scripts/validate.py",
+    "actions_to_do_expected_values": "passed by scripts/validate.py",
+    "xlsx_archive_integrity": "passed by scripts/validate.py",
+    "root_page_creation_consistent": true,
+    "course_duration_matches_syllabus": true
+  },
+  "counts": {
+    "companies": 4,
+    "contacts": 6,
+    "opportunities": 5,
+    "actions": 8
+  },
+  "known_unverified_items": [
+    "Disponibilité du connecteur Notion MCP sur tous les comptes Claude Free étudiants.",
+    "Récupération du manifeste public depuis chaque compte Claude Free.",
+    "Nombre réel d’opérations MCP et consommation de quota.",
+    "Construction complète depuis un workspace Notion vierge.",
+    "Lisibilité réelle desktop/mobile.",
+    "Captures d’écran annotées et parcours visuel final."
+  ],
+  "notes": [
+    "Le prompt de construction crée la page racine; l’étudiant ne la crée pas manuellement.",
+    "Les templates et layouts avancés sont reportés hors du parcours principal.",
+    "Les cinq vues réutilisent un DSL Notion explicite stocké dans le manifeste.",
+    "Le script ne prouve pas la compatibilité live avec Notion MCP ou Claude Free."
+  ]
+}

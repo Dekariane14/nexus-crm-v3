@@ -1,0 +1,36 @@
+# Changelog | NEXUS CRM V3
+
+Toutes les modifications notables de la bibliothèque sont consignées ici.
+
+## [3.0.0] - 2026-12-06
+
+### Ajouté
+
+- Clarification du parcours étudiant : le workspace reste vierge et le prompt crée la page racine.
+- Configurations DSL exactes des cinq vues, notamment le filtre de dates relatives compatible avec la documentation MCP.
+- Conducteur pédagogique de 6 heures effectives et version Markdown du cahier des charges.
+- Stratégie de construction allégée : relations réciproques ajoutées dans le DDL lorsque le connecteur le permet, lots de données par base, templates et layouts avancés reportés.
+
+- Manifeste consolidé dans `releases/v3/manifest.json`.
+- Quatre bases canoniques et six paires de relations réciproques.
+- Trois rollups cœur sur la base Entreprises.
+- Cinq vues fonctionnelles et quatre vues table sources.
+- Dataset fictif embarqué dans le manifeste et distribué séparément en JSON.
+- Export initial CSV et classeur étudiant XLSX.
+- Prompt de construction principal, prompt de reprise et prompt d'audit en lecture seule.
+- Guide étudiant, blueprint technique, règles UX/UI et checklist enseignant.
+- Résultats attendus et script de validation structurelle.
+
+### À valider avant diffusion comme version stable
+
+- Construction complète sur un workspace Notion vierge.
+- Compatibilité des opérations avec le connecteur MCP Notion réellement disponible.
+- Relations, rollups, vues, filtres, tris et mise en page.
+- Connexion Claude Free et récupération du manifeste public.
+- Consommation, temps de construction et procédure de reprise sur compte indépendant.
+
+### Limites connues
+
+- Les modèles de saisie restent optionnels si le connecteur ne permet pas leur création.
+- Les captures d'écran finales devront être produites après la recette sur les interfaces réellement utilisées.
+- La cible de 22 à 28 opérations MCP est une estimation de conception, pas une mesure de quota.

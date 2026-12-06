@@ -4,7 +4,7 @@
 - Accueil fusionné, 3 enfants, 5 vues cœur, graphique unique facultatif.
 - Réf. démo stable ; Date réalisée pour historique ; actions en retard et sans date visibles ; données V3.1 synchronisées.
 - 4 DDL préconfigurés, lots, 3 rollups groupés ; précontrôle dans le prompt autorisé.
-- Recette live et captures annotées à réaliser. Historique V3.0 préservé.
+- Capture annotée de l'état connecté intégrée ; recette live et autres écrans à vérifier. Historique V3.0 préservé.
 
 # Changelog | NEXUS CRM V3
 

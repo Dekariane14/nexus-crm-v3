@@ -1,3 +1,10 @@
+# Portail V3.1 · révision UI 2 (2026-12-06)
+
+- Parcours étudiant à huit écrans successifs, inspiré du portail ABM : contrôles bloquants, progression locale, choix du modèle, copie conditionnée, reprise ciblée et retour au CRM.
+- Captures réelles annotées et recadrées : menu des espaces Notion, nom de l'espace, connecteur Claude et choix du modèle.
+- Aucun changement au moteur RC3, aux données, aux vues ni aux appels MCP prévus.
+- Tests Chromium sur interface rendue avec stockage et presse-papiers simulés ; ouverture externe et usage réel à vérifier.
+
 # V3.1.0-rc.3 (2026-12-06)
 
 - Guide express opérationnel dans Notion : parcours de saisie, champs, liens directs et suivi quotidien. Création après les bases, un appel supplémentaire. Aucune modification du schéma, des données ou des vues.

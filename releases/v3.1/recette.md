@@ -14,3 +14,7 @@ Statut : RC2 candidate. Le 6 décembre 2026, la RC1 a été construite dans un e
 - Aucune mise en production certifiée avant passage des critères T01–T13 du dossier V3 et validation visuelle par l'enseignant.
 
 - RC3 : aucun changement de données, schéma ou vues. Un seul appel de création de page supplémentaire pour produire le guide avec les URL réelles. Tester les sept liens et la saisie manuelle ; aucune URL privée d'un étudiant dans le dépôt.
+
+## Recette portail guidé (révision UI 2)
+
+Le 6/12, parcours complet, validations bloquantes, injection du nom avec guillemets, copie simulée, URL Notion et rejet d'un domaine externe, restauration de l'état, réinitialisation et largeur mobile ont passé des tests Chromium sur HTML rendu avec stockage et presse-papiers simulés. Aucune erreur JavaScript observée. La charge utile RC3 correspond exactement au fichier antérieur. L'accès aux services externes et le presse-papiers natif du navigateur de l'étudiant restent à vérifier.

@@ -9,3 +9,7 @@ Les séquences 6 h du conducteur V3 restent applicables : analyser l'export, mod
 RC2 : correction du rollup de comptage. Un premier test RC1 a produit le CRM complet selon le compte rendu de Claude ; les vérifications visuelles et métier restent nécessaires.
 
 RC3 : dans Notion, le Guide express devient le parcours de prise en main. Il contient l'ordre de saisie, les champs à renseigner, les liens vers les bases et le suivi quotidien. Le guide est créé après les bases pour résoudre les URL propres à chaque étudiant.
+
+## Portail guidé (révision UI 2)
+
+Télécharge index.html et ouvre-le dans Chrome ou Edge. Suis les huit étapes : espace Notion, nom exact, connexion, modèle IA, construction, vérification, prise en main manuelle, lecture MCP. Les validations sont déclaratives et bloquent la progression. Le nom et le lien facultatif du CRM sont stockés localement si le navigateur l'autorise. En cas d'interruption, utilise le prompt de reprise dans la même conversation. Ne relance pas le prompt maître. Le CSV est accessible via Options pour l'analyse pédagogique. Aucune API ni clé nécessaire.

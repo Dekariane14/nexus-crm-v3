@@ -1,0 +1,295 @@
+{
+  "E": {
+    "columns": [
+      "Réf. démo",
+      "Entreprise",
+      "Secteur",
+      "Site web",
+      "Statut du compte"
+    ],
+    "rows": [
+      [
+        "ENT-001",
+        "Althéa Industrie",
+        "Industrie",
+        "https://althea-industrie.example",
+        "Prospect"
+      ],
+      [
+        "ENT-002",
+        "Medivance Santé",
+        "Santé",
+        "https://medivance-sante.example",
+        "Prospect"
+      ],
+      [
+        "ENT-003",
+        "LogiNova Transport",
+        "Transport & logistique",
+        "https://loginova-transport.example",
+        "Prospect"
+      ],
+      [
+        "ENT-004",
+        "Atelier 9 Architecture",
+        "Architecture",
+        "https://atelier9-architecture.example",
+        "Client"
+      ]
+    ]
+  },
+  "C": {
+    "columns": [
+      "Réf. démo",
+      "Nom complet",
+      "Entreprise",
+      "Fonction",
+      "E-mail",
+      "Statut"
+    ],
+    "rows": [
+      [
+        "CON-001",
+        "Camille Bernard",
+        "@ENT-001",
+        "Directrice des systèmes d'information",
+        "camille.bernard@example.com",
+        "Actif"
+      ],
+      [
+        "CON-002",
+        "Mehdi Laurent",
+        "@ENT-001",
+        "Responsable achats",
+        "mehdi.laurent@example.com",
+        "Actif"
+      ],
+      [
+        "CON-003",
+        "Sarah Petit",
+        "@ENT-002",
+        "Responsable informatique",
+        "sarah.petit@example.com",
+        "Actif"
+      ],
+      [
+        "CON-004",
+        "Thomas Nguyen",
+        "@ENT-003",
+        "Directeur général",
+        "thomas.nguyen@example.com",
+        "Actif"
+      ],
+      [
+        "CON-005",
+        "Léa Martin",
+        "@ENT-003",
+        "Responsable des opérations",
+        "lea.martin@example.com",
+        "À qualifier"
+      ],
+      [
+        "CON-006",
+        "Hugo Robert",
+        "@ENT-004",
+        "Associé",
+        "hugo.robert@example.com",
+        "Actif"
+      ]
+    ]
+  },
+  "O": {
+    "columns": [
+      "Réf. démo",
+      "Opportunité",
+      "Entreprise",
+      "Contact principal",
+      "Montant",
+      "Étape",
+      "Probabilité (%)",
+      "date:Date de clôture cible:start"
+    ],
+    "rows": [
+      [
+        "OPP-001",
+        "Modernisation de l'infrastructure",
+        "@ENT-001",
+        "@CON-001",
+        42000,
+        "À qualifier",
+        20,
+        "2027-01-30"
+      ],
+      [
+        "OPP-002",
+        "Audit de cybersécurité",
+        "@ENT-001",
+        "@CON-002",
+        18000,
+        "Proposition",
+        60,
+        "2027-01-15"
+      ],
+      [
+        "OPP-003",
+        "Migration vers le cloud",
+        "@ENT-002",
+        "@CON-003",
+        65000,
+        "Découverte",
+        30,
+        "2027-02-28"
+      ],
+      [
+        "OPP-004",
+        "TMS et intégration SI",
+        "@ENT-003",
+        "@CON-004",
+        52000,
+        "Négociation",
+        80,
+        "2026-12-22"
+      ],
+      [
+        "OPP-005",
+        "Refonte du réseau informatique",
+        "@ENT-004",
+        "@CON-006",
+        12000,
+        "Gagnée",
+        100,
+        "2026-11-30"
+      ]
+    ]
+  },
+  "A": {
+    "columns": [
+      "Réf. démo",
+      "Action",
+      "date:Date:start",
+      "date:Date réalisée:start",
+      "Type",
+      "Statut",
+      "Priorité",
+      "Entreprise",
+      "Contact",
+      "Opportunité",
+      "Compte rendu",
+      "Prochaine étape"
+    ],
+    "rows": [
+      [
+        "ACT-001",
+        "Appel de découverte",
+        "2026-12-01",
+        "2026-12-01",
+        "Appel",
+        "Terminée",
+        "Normale",
+        "@ENT-001",
+        "@CON-001",
+        "@OPP-001",
+        "Premier échange sur les limites de l'infrastructure actuelle et les besoins de modernisation.",
+        "Qualifier les contraintes techniques et le calendrier."
+      ],
+      [
+        "ACT-002",
+        "Envoi de la proposition",
+        "2026-12-04",
+        "2026-12-04",
+        "E-mail",
+        "Terminée",
+        "Normale",
+        "@ENT-001",
+        "@CON-002",
+        "@OPP-002",
+        "Proposition d'audit transmise au service achats après échange avec la DSI.",
+        "Obtenir un retour sur le périmètre et les conditions."
+      ],
+      [
+        "ACT-003",
+        "Relance après proposition",
+        "2026-12-07",
+        null,
+        "Relance",
+        "À faire",
+        "Haute",
+        "@ENT-001",
+        "@CON-002",
+        "@OPP-002",
+        "Aucune réponse reçue depuis l'envoi de la proposition.",
+        "Appeler le contact pour confirmer la bonne réception et identifier les objections."
+      ],
+      [
+        "ACT-004",
+        "Réunion de cadrage cloud",
+        "2026-12-09",
+        null,
+        "Réunion",
+        "À faire",
+        "Haute",
+        "@ENT-002",
+        "@CON-003",
+        "@OPP-003",
+        "Réunion à organiser autour des applications, de la sécurité et des contraintes de migration.",
+        "Préparer les questions de cadrage et les participants."
+      ],
+      [
+        "ACT-005",
+        "Démonstration de la solution TMS",
+        "2026-12-03",
+        "2026-12-03",
+        "Démonstration",
+        "Terminée",
+        "Normale",
+        "@ENT-003",
+        "@CON-004",
+        "@OPP-004",
+        "Démonstration réalisée. Le prospect souhaite approfondir les interfaces avec son SI.",
+        "Documenter les interfaces nécessaires et les dépendances."
+      ],
+      [
+        "ACT-006",
+        "Validation du planning pilote",
+        "2026-12-10",
+        null,
+        "Réunion",
+        "À faire",
+        "Haute",
+        "@ENT-003",
+        "@CON-005",
+        "@OPP-004",
+        "Point de validation opérationnelle à planifier avec la responsable des opérations.",
+        "Valider les disponibilités et les critères de réussite du pilote."
+      ],
+      [
+        "ACT-007",
+        "Réunion de clôture",
+        "2026-11-28",
+        "2026-11-28",
+        "Réunion",
+        "Terminée",
+        "Normale",
+        "@ENT-004",
+        "@CON-006",
+        "@OPP-005",
+        "Accord obtenu sur la refonte du réseau et le périmètre de déploiement.",
+        "Préparer le lancement du projet."
+      ],
+      [
+        "ACT-008",
+        "Bilan de déploiement",
+        "2026-12-02",
+        "2026-12-02",
+        "Compte rendu",
+        "Terminée",
+        "Basse",
+        "@ENT-004",
+        "@CON-006",
+        "@OPP-005",
+        "Bilan initial réalisé avec le client après la mise en service.",
+        "Planifier le point de suivi à 30 jours."
+      ]
+    ]
+  }
+}

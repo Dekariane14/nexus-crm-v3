@@ -1,0 +1,142 @@
+{
+  "release": "3.1.0-rc.1",
+  "root": [
+    "R",
+    "NEXUS CRM",
+    "🧭",
+    "**Sales Command Center**\nPilote tes relances et tes opportunités. Ouvre les espaces ci-dessous pour gérer tes comptes et ton calendrier."
+  ],
+  "pages": [
+    [
+      "P",
+      "Comptes & Contacts",
+      "👥",
+      "Portefeuille et interlocuteurs. Crée ou ouvre une fiche dans les vues ci-dessous."
+    ],
+    [
+      "D",
+      "Data Hub",
+      "🗂️",
+      "Les quatre bases sources. Utilise le calendrier pour planifier les actions."
+    ],
+    [
+      "G",
+      "Guide express",
+      "📘",
+      "## Saisir\n1. Crée l’entreprise, puis le contact.\n2. Crée l’opportunité liée et son action.\n3. Termine l’action : renseigne Date réalisée (date effective) et Statut = Terminée. Ne confonds pas Date (prévue) et Date réalisée.\n## Piloter\nDéplace une affaire dans le Kanban, adapte sa probabilité et son montant. Pour un compte, consulte ses contacts et son historique. Les valeurs cumulées incluent les affaires clôturées.\n## Qualité\nUne seule fiche par objet. Réf. démo est réservée au jeu fictif ; laisse-la vide pour tes nouvelles fiches. Ne saisis pas de vraies données dans ce laboratoire.\n## MCP\nDemande à Claude de lire les actions en retard et à venir sans modifier les données."
+    ]
+  ],
+  "schema": [
+    [
+      "E",
+      "Entreprises",
+      "CREATE TABLE (\"Entreprise\" TITLE, \"Réf. démo\" RICH_TEXT, \"Secteur\" SELECT('Industrie':blue,'Santé':green,'Transport & logistique':orange,'Architecture':purple), \"Site web\" URL, \"Statut du compte\" SELECT('Prospect':blue,'Client':green,'Ancien client':gray,'Partenaire':purple))"
+    ],
+    [
+      "C",
+      "Contacts",
+      "CREATE TABLE (\"Nom complet\" TITLE, \"Réf. démo\" RICH_TEXT, \"Entreprise\" RELATION('@E', DUAL 'Contacts'), \"Fonction\" RICH_TEXT, \"E-mail\" EMAIL, \"Téléphone\" PHONE_NUMBER, \"Statut\" SELECT('Actif':green,'À qualifier':orange,'Inactif':gray))"
+    ],
+    [
+      "O",
+      "Opportunités",
+      "CREATE TABLE (\"Opportunité\" TITLE, \"Réf. démo\" RICH_TEXT, \"Entreprise\" RELATION('@E', DUAL 'Opportunités'), \"Contact principal\" RELATION('@C', DUAL 'Opportunités'), \"Montant\" NUMBER FORMAT 'euro', \"Étape\" SELECT('À qualifier':gray,'Découverte':blue,'Proposition':purple,'Négociation':orange,'Gagnée':green,'Perdue':red), \"Probabilité (%)\" NUMBER, \"Date de clôture cible\" DATE)"
+    ],
+    [
+      "A",
+      "Actions commerciales",
+      "CREATE TABLE (\"Action\" TITLE, \"Réf. démo\" RICH_TEXT, \"Date\" DATE, \"Date réalisée\" DATE, \"Type\" SELECT('Appel':blue,'E-mail':gray,'Réunion':purple,'Démonstration':green,'Relance':orange,'Compte rendu':gray), \"Statut\" SELECT('À faire':orange,'En cours':blue,'Terminée':green,'Annulée':gray), \"Priorité\" SELECT('Basse':gray,'Normale':blue,'Haute':orange,'Urgente':red), \"Entreprise\" RELATION('@E', DUAL 'Actions commerciales'), \"Contact\" RELATION('@C', DUAL 'Actions commerciales'), \"Opportunité\" RELATION('@O', DUAL 'Actions commerciales'), \"Compte rendu\" RICH_TEXT, \"Prochaine étape\" RICH_TEXT)"
+    ]
+  ],
+  "rollups": "ADD COLUMN \"Nombre de contacts\" ROLLUP('Contacts','Nom complet','count_all'); ADD COLUMN \"Valeur cumulée des opportunités\" ROLLUP('Opportunités','Montant','sum'); ADD COLUMN \"Dernière interaction\" ROLLUP('Actions commerciales','Date réalisée','latest_date')",
+  "views": [
+    [
+      "R",
+      "A",
+      "table",
+      "01 · Actions à traiter",
+      "FILTER \"Statut\" IN (\"À faire\",\"En cours\"); FILTER \"Date\" <= \"one_week_from_now\" OR \"Date\" IS EMPTY; SORT BY \"Date\" ASC; SHOW \"Action\",\"Date\",\"Priorité\",\"Entreprise\",\"Statut\"; WRAP CELLS true; WIDTH \"Action\" 260, \"Entreprise\" 200"
+    ],
+    [
+      "R",
+      "O",
+      "board",
+      "02 · Pipeline actif",
+      "FILTER \"Étape\" != \"Gagnée\"; FILTER \"Étape\" != \"Perdue\"; GROUP BY \"Étape\"; SORT BY \"Date de clôture cible\" ASC; SHOW \"Opportunité\",\"Entreprise\",\"Montant\",\"Date de clôture cible\"; CARD LAYOUT compact"
+    ],
+    [
+      "P",
+      "E",
+      "gallery",
+      "Portfolio entreprises",
+      "SORT BY \"Entreprise\" ASC; SHOW \"Secteur\",\"Statut du compte\",\"Nombre de contacts\",\"Valeur cumulée des opportunités\",\"Dernière interaction\"; CARD LAYOUT compact; CARD SIZE medium; WRAP PROPERTIES true"
+    ],
+    [
+      "P",
+      "C",
+      "table",
+      "Répertoire contacts",
+      "SORT BY \"Nom complet\" ASC; SHOW \"Nom complet\",\"Entreprise\",\"Fonction\",\"E-mail\",\"Statut\"; WRAP CELLS true"
+    ],
+    [
+      "D",
+      "A",
+      "calendar",
+      "Calendrier commercial",
+      "CALENDAR BY \"Date\"; FILTER \"Statut\" != \"Annulée\"; SHOW \"Action\",\"Statut\",\"Priorité\",\"Entreprise\""
+    ]
+  ],
+  "optional": [
+    "R",
+    "O",
+    "chart",
+    "Valeur du pipeline actif",
+    "FILTER \"Étape\" != \"Gagnée\"; FILTER \"Étape\" != \"Perdue\"; CHART number AGGREGATE sum ON \"Montant\" COLOR blue HEIGHT small"
+  ],
+  "expected": {
+    "counts": [
+      4,
+      6,
+      5,
+      8
+    ],
+    "pipeline": 177000,
+    "won": 12000,
+    "total": 189000,
+    "reference": "2026-12-08",
+    "todo": [
+      "ACT-003",
+      "ACT-004",
+      "ACT-006"
+    ],
+    "overdue": [
+      "ACT-003"
+    ],
+    "rollups": [
+      [
+        "ENT-001",
+        2,
+        60000,
+        "2026-12-04"
+      ],
+      [
+        "ENT-002",
+        1,
+        65000,
+        null
+      ],
+      [
+        "ENT-003",
+        2,
+        52000,
+        "2026-12-03"
+      ],
+      [
+        "ENT-004",
+        1,
+        12000,
+        "2026-12-02"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Parcours V3.1 (candidate)
+
+Ouvre le fichier index.html téléchargé depuis GitHub dans Chrome ou Edge, ou le site GitHub Pages lorsqu'il a été activé. Le portail contient les briques compilées de cette version. Il n'appelle pas Claude ni Notion ; tu déclenches la construction dans Claude après avoir connecté ton workspace gratuit dédié. Saisis son nom et confirme le périmètre, copie le prompt unique, puis colle-le dans Claude. N'ajoute aucun connecteur GitHub. En cas d'interruption, utilise la reprise de la même conversation. 
+
+Le CRM s'ouvre directement sur Sales Command Center (racine NEXUS CRM). Trois pages enfants : Comptes & Contacts, Data Hub, Guide express. Les quatre bases sont uniques, les cinq vues liées sont dynamiques. Un seul graphique numérique facultatif est réservé au pipeline actif. Les 3 rollups sont calculés depuis les relations ; Date réalisée sert à l'historique, Date à la planification. Pour les nouvelles fiches, laisse Réf. démo vide. Le jeu initial dénormalisé est dans releases/v3.1/Export_initial_etudiant.csv. Ne mélange pas les fichiers V3 et V3.1.
+
+Les séquences 6 h du conducteur V3 restent applicables : analyser l'export, modéliser les quatre objets, construire puis manipuler, reporting, MCP, restitution. Les références et les résultats attendus sont actualisés dans la recette V3.1. Le test utilisateur et les captures annotées restent à faire.

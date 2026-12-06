@@ -1,3 +1,11 @@
+# Changelog V3.1.0-rc.1 (2026-12-06)
+
+- Portail autonome, prompt compact préassemblé, aucun appel GitHub par Claude.
+- Accueil fusionné, 3 enfants, 5 vues cœur, graphique unique facultatif.
+- Réf. démo stable ; Date réalisée pour historique ; actions en retard et sans date visibles ; données V3.1 synchronisées.
+- 4 DDL préconfigurés, lots, 3 rollups groupés ; précontrôle dans le prompt autorisé.
+- Recette live et captures annotées à réaliser. Historique V3.0 préservé.
+
 # Changelog | NEXUS CRM V3
 
 Toutes les modifications notables de la bibliothèque sont consignées ici.

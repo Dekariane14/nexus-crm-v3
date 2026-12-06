@@ -1,3 +1,7 @@
+# NEXUS CRM
+
+**Version candidate V3.1.0-rc.1** : [portail HTML autonome](index.html) (télécharger le fichier puis ouvrir dans Chrome/Edge), [guide](releases/v3.1/guide.md), [CSV étudiant](releases/v3.1/Export_initial_etudiant.csv), [recette et mesures](releases/v3.1/recette.md). Les briques techniques sont dans `releases/v3.1/`. Le prompt autonome est assemblé localement à partir des briques compilées ; aucun appel GitHub par Claude. Le fichier `prompts/build-v31.txt` est un exemple avec workspace fictif : adapter le nom via le portail. Cette version est candidate, pas encore validée sur Claude Free. Les anciens fichiers V3.0 sont conservés comme historique ci-dessous.
+
 # NEXUS CRM V3
 
 **Bibliothèque publique de spécifications et de composants pédagogiques pour construire un CRM commercial dans Notion.**

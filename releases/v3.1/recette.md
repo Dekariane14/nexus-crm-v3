@@ -1,0 +1,14 @@
+# Recette V3.1.0-rc.1
+
+Statut : candidate, non testée en direct sur Claude Free. Les contrôles statiques ne constituent pas une recette Notion.
+
+- Ancien volume prompt + manifeste : 46989 caractères.
+- Prompt assemblé pour « Espace V3.1 » : 12909 caractères (réduction 72.5 %). Caractères, pas tokens ni quota.
+- 4 bases / 6 couples / 3 rollups / 5 vues cœur / 23 lignes / 1 graphique numérique facultatif.
+- 4 DDL, 4 lots, 1 update rollups, 5 créations de vues, 2 lots de pages. Précontrôles et fetch obligatoires + lecture de recette. Estimation nominale : 25 à 30 appels Notion selon outils, hors erreurs/approbations. Le graphique ajoute 1 appel.
+- Contrôles effectués à la génération : {"counts":true,"ids":true,"foreignKeys":true,"pipeline":true,"overdue":true,"completedDates":true,"compact":true,"views":true}.
+- Test réel : espace vierge + Claude Free, un prompt, pas de relance. Noter modèle, temps, appels visibles, interruptions et autorisations natives. Vérifier 23 lignes, les 6 couples, les 3 rollups, les 5 vues, l'absence de doublons et les mises à jour manuelles. Puis interroger en lecture seule. Refaire sur deux autres parcours indépendants sans contourner les quotas.
+- Données attendues au 8/12 : {"counts":[4,6,5,8],"pipeline":177000,"won":12000,"total":189000,"reference":"2026-12-08","todo":["ACT-003","ACT-004","ACT-006"],"overdue":["ACT-003"],"rollups":[["ENT-001",2,60000,"2026-12-04"],["ENT-002",1,65000,null],["ENT-003",2,52000,"2026-12-03"],["ENT-004",1,12000,"2026-12-02"]]}.
+- Les dates réalisées sont désormais distinctes des dates prévues. ACT-003 passe au 7/12 pour démontrer le retard. Les numéros fictifs non réservés ont été retirés. Les champs téléphone restent disponibles.
+- Vérifier les écrans de connexion et annoter les captures originales avant diffusion. Tester le rendu du portail, le presse-papiers et le comportement de la vue numérique gratuite. Le HTML est autonome et ne demande aucune clé.
+- Aucune mise en production certifiée avant passage des critères T01–T13 du dossier V3 et validation visuelle par l'enseignant.

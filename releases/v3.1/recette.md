@@ -1,9 +1,9 @@
-# Recette V3.1.0-rc.1
+# Recette V3.1.0-rc.2
 
-Statut : candidate, non testée en direct sur Claude Free. Les contrôles statiques ne constituent pas une recette Notion.
+Statut : RC2 candidate. Le 6 décembre 2026, la RC1 a été construite dans un espace dédié lors d'un test enseignant rapporté par Claude : 4 bases, 6 relations, 3 rollups, 23 lignes, 5 vues cœur et 1 graphique facultatif, sans reprise signalée. Un appel de rollup a été refusé puis corrigé (`count_all` → `count`). RC2 intègre cette correction. Les valeurs des rollups, le résultat des vues, le rendu et le quota restant ne sont pas encore vérifiés.
 
 - Ancien volume prompt + manifeste : 46989 caractères.
-- Prompt assemblé pour « Espace V3.1 » : 12909 caractères (réduction 72.5 %). Caractères, pas tokens ni quota.
+- Prompt assemblé pour « Espace V3.1 » : 12905 caractères (réduction 72.5 %). Caractères, pas tokens ni quota.
 - 4 bases / 6 couples / 3 rollups / 5 vues cœur / 23 lignes / 1 graphique numérique facultatif.
 - 4 DDL, 4 lots, 1 update rollups, 5 créations de vues, 2 lots de pages. Précontrôles et fetch obligatoires + lecture de recette. Estimation nominale : 25 à 30 appels Notion selon outils, hors erreurs/approbations. Le graphique ajoute 1 appel.
 - Contrôles effectués à la génération : {"counts":true,"ids":true,"foreignKeys":true,"pipeline":true,"overdue":true,"completedDates":true,"compact":true,"views":true}.

@@ -1,3 +1,8 @@
+# V3.1.0-rc.2 (2026-12-06)
+
+- Correction du rollup Nombre de contacts : `count` au lieu de `count_all`, conformément au résultat du test RC1.
+- Journal de recette mis à jour. Aucun ajout de fonctionnalité ni changement de données.
+
 # Changelog V3.1.0-rc.1 (2026-12-06)
 
 - Portail autonome, prompt compact préassemblé, aucun appel GitHub par Claude.

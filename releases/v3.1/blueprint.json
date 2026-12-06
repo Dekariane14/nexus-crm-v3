@@ -1,5 +1,5 @@
 {
-  "release": "3.1.0-rc.1",
+  "release": "3.1.0-rc.2",
   "root": [
     "R",
     "NEXUS CRM",
@@ -48,7 +48,7 @@
       "CREATE TABLE (\"Action\" TITLE, \"Réf. démo\" RICH_TEXT, \"Date\" DATE, \"Date réalisée\" DATE, \"Type\" SELECT('Appel':blue,'E-mail':gray,'Réunion':purple,'Démonstration':green,'Relance':orange,'Compte rendu':gray), \"Statut\" SELECT('À faire':orange,'En cours':blue,'Terminée':green,'Annulée':gray), \"Priorité\" SELECT('Basse':gray,'Normale':blue,'Haute':orange,'Urgente':red), \"Entreprise\" RELATION('@E', DUAL 'Actions commerciales'), \"Contact\" RELATION('@C', DUAL 'Actions commerciales'), \"Opportunité\" RELATION('@O', DUAL 'Actions commerciales'), \"Compte rendu\" RICH_TEXT, \"Prochaine étape\" RICH_TEXT)"
     ]
   ],
-  "rollups": "ADD COLUMN \"Nombre de contacts\" ROLLUP('Contacts','Nom complet','count_all'); ADD COLUMN \"Valeur cumulée des opportunités\" ROLLUP('Opportunités','Montant','sum'); ADD COLUMN \"Dernière interaction\" ROLLUP('Actions commerciales','Date réalisée','latest_date')",
+  "rollups": "ADD COLUMN \"Nombre de contacts\" ROLLUP('Contacts','Nom complet','count'); ADD COLUMN \"Valeur cumulée des opportunités\" ROLLUP('Opportunités','Montant','sum'); ADD COLUMN \"Dernière interaction\" ROLLUP('Actions commerciales','Date réalisée','latest_date')",
   "views": [
     [
       "R",
